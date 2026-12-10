@@ -7,7 +7,11 @@
 
     <!-- The same card elements are used in both layouts so the view transition
          can slide each one from the stack into the list and back. -->
-    <div class="cards" :class="expanded ? 'cards--list' : 'cards--stack'">
+    <div
+      class="cards"
+      :class="expanded ? 'cards--list' : 'cards--stack'"
+      :style="{ '--n': visible.length }"
+    >
       <div v-for="(p, i) in visible" :key="p.title" class="project-row" data-project-row>
         <a
           class="card"
@@ -161,9 +165,15 @@ function goToLast() {
 
 // Collapsed: overlapping cards, each covering half of the previous one.
 // Rows use display: contents so the cards sit directly in the flex row.
+// Card width is sized from the card count (--n) so the whole stack fits on
+// one line: total width = w * (1 + (n - 1) * visible-part-of-each-card).
 .cards--stack {
   display: flex;
   justify-content: center;
+
+  .card {
+    --w: min(30rem, calc(100cqi / (1 + (var(--n) - 1) * 0.5)));
+  }
 
   .project-row {
     display: contents;
@@ -177,7 +187,7 @@ function goToLast() {
   // covered card stays visible).
   @include mq(md) {
     .card {
-      --w: calc(100cqi / 1.9);
+      --w: calc(100cqi / (1 + (var(--n) - 1) * 0.3));
     }
 
     .project-row + .project-row .card {
