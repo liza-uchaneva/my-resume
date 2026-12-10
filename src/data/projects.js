@@ -10,11 +10,11 @@ export default [
     title: "heistlog",
     featured: true,
     description:
-      "A digital character sheet app for heist tabletop RPGs: sheets are described in YAML with text, number, checkbox, radio, badge and track fields, and rendered as interactive forms. Deployed on DigitalOcean.",
+      "A real-time companion app for tabletop RPG sessions: the GM runs clocks, reveals people and places, and updates character and crew sheets built from YAML templates, while players follow along live. Deployed on DigitalOcean.",
     learned: "",
-    tech: ["YAML", "DigitalOcean"],
+    tech: ["React", "TypeScript", "ASP.NET Core", "SignalR", "PostgreSQL", "Docker"],
     demo: "https://heistlog-app-xgje7.ondigitalocean.app/",
-    source: "",
+    source: "https://github.com/liza-uchaneva/HeistLog",
     img: img("heistlog.png"),
   },
   {
