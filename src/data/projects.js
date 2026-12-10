@@ -7,6 +7,17 @@ const img = (file) =>
 
 export default [
   {
+    title: "heistlog",
+    featured: true,
+    description:
+      "A real-time companion app for tabletop RPG sessions: the GM runs clocks, reveals people and places, and updates character and crew sheets built from YAML templates, while players follow along live. Deployed on DigitalOcean.",
+    learned: "",
+    tech: ["React", "TypeScript", "ASP.NET Core", "SignalR", "PostgreSQL", "Docker"],
+    demo: "https://heistlog-app-xgje7.ondigitalocean.app/",
+    source: "https://github.com/liza-uchaneva/HeistLog",
+    img: img("heistlog.png"),
+  },
+  {
     title: "map builder",
     featured: true,
     description:
@@ -49,25 +60,5 @@ export default [
     demo: "https://liza-uchaneva.github.io/GhostGame/",
     source: "https://github.com/liza-uchaneva/GhostGame",
     img: img("ghost.png"),
-  },
-  {
-    title: "weather API",
-    description:
-      "A weather forecast app with daily and hourly forecasts and a temperature chart.",
-    learned: "",
-    tech: ["JavaScript", "Chart.js", "Visual Crossing API"],
-    demo: "https://liza-uchaneva.github.io/WeatherApp_TheOdinProject-/",
-    source: "https://github.com/liza-uchaneva/WeatherApp_TheOdinProject-",
-    img: img("weather.jpg"),
-  },
-  {
-    title: "library",
-    description:
-      "A personal book library: add books, mark them as read and remove them.",
-    learned: "",
-    tech: ["JavaScript", "HTML", "CSS"],
-    demo: "https://liza-uchaneva.github.io/Library_TheOdinProject/",
-    source: "https://github.com/liza-uchaneva/Library_TheOdinProject",
-    img: img("library.png"),
   },
 ];

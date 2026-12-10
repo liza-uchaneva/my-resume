@@ -29,7 +29,7 @@
               <li v-for="t in p.tech" :key="t">{{ t }}</li>
             </ul>
             <div class="project-links">
-              <a :href="p.source" target="_blank" rel="noreferrer">source↗</a>
+              <a v-if="p.source" :href="p.source" target="_blank" rel="noreferrer">source↗</a>
               <a :href="p.demo" target="_blank" rel="noreferrer">demo↗</a>
             </div>
           </div>
