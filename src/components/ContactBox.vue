@@ -12,7 +12,7 @@
       </p>
       <p>
         Take a look at my
-        <a class="accent accent--underline" :href="cvUrl" target="_blank" rel="noreferrer">CV</a>.
+        <a class="accent accent--underline" :href="cvUrl" target="_blank" rel="noreferrer">resume</a>.
       </p>
       <p>
         If you’d like to chat, share ideas, or talk about an opportunity, feel free to
